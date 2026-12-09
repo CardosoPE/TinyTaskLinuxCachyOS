@@ -1,0 +1,12 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Type=Application
+Name=TinyTask Linux
+GenericName=Gravador de macros
+Comment=Grava e repete ações de teclado e mouse
+Exec=tinytask-linux
+Icon=tinytask-linux
+Terminal=false
+Categories=Utility;
+Keywords=macro;autoclick;tinytask;gravador;
+StartupWMClass=tinytask-linux

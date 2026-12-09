@@ -1,0 +1,2 @@
+# TinyTask Linux: permite ao grupo "input" criar dispositivos virtuais (reprodução)
+KERNEL=="uinput", SUBSYSTEM=="misc", GROUP="input", MODE="0660", OPTIONS+="static_node=uinput"
